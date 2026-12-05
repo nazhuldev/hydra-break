@@ -1,17 +1,13 @@
 <!DOCTYPE html>
 <html lang="vi">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nhắc uống nước & nghỉ mắt</title>
-    <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💧</text></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap"
-        rel="stylesheet">
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nhắc uống nước &amp; nghỉ mắt</title>
+<link href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;💧&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<style>
         :root {
             --bg-deep: #0A2A33;
             --bg-card: #0F333D;
@@ -316,99 +312,83 @@
             line-height: 1.6;
         }
     </style>
-</head>
-
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body>
-
-    <div class="app">
-        <div class="header">
-            <div class="eyebrow">Trợ lý nhỏ cho dân ngồi máy tính</div>
-            <h1>Uống nước & nghỉ mắt đúng giờ</h1>
-        </div>
-
-        <div class="grid">
-            <!-- WATER PANEL -->
-            <div class="panel water">
-                <div class="count-badge" id="waterCount">0 lần</div>
-                <div class="panel-title">💧 Uống nước</div>
-                <div class="panel-sub">Mỗi <span id="waterIntervalLabel">30</span> phút, nhắc bạn nạp nước cho cơ thể
+<div class="app">
+<div class="header">
+<div class="eyebrow">Trợ lý nhỏ cho dân ngồi máy tính</div>
+<h1>Uống nước &amp; nghỉ mắt đúng giờ</h1>
+</div>
+<div class="grid">
+<!-- WATER PANEL -->
+<div class="panel water">
+<div class="count-badge" id="waterCount">0 lần</div>
+<div class="panel-title">💧 Uống nước</div>
+<div class="panel-sub">Mỗi <span id="waterIntervalLabel">30</span> phút, nhắc bạn nạp nước cho cơ thể
                 </div>
-
-                <div class="glass-wrap">
-                    <svg class="glass-svg" viewBox="0 0 100 130">
-                        <defs>
-                            <clipPath id="glassClip">
-                                <path d="M22 8 H78 L70 118 Q50 128 30 118 Z" />
-                            </clipPath>
-                        </defs>
-                        <g clip-path="url(#glassClip)">
-                            <rect id="waterFillRect" class="glass-fill" x="0" y="130" width="100" height="0" />
-                        </g>
-                        <path class="glass-outline" d="M22 8 H78 L70 118 Q50 128 30 118 Z" />
-                    </svg>
-                </div>
-
-                <div class="timer" id="waterTimer">30:00</div>
-                <div class="timer-label">đến lần nhắc tiếp theo</div>
-
-                <div class="controls">
-                    <button class="btn-primary" id="waterToggle">Bắt đầu</button>
-                    <button class="btn-secondary" id="waterReset">Đặt lại</button>
-                </div>
-
-                <div class="slider-row">
-                    <span>Chu kỳ</span>
-                    <input type="range" id="waterSlider" min="10" max="90" step="5" value="30">
-                    <span class="interval-val"><span id="waterSliderVal">30</span> phút</span>
-                </div>
-            </div>
-
-            <!-- EYE PANEL -->
-            <div class="panel eye">
-                <div class="count-badge" id="eyeCount">0 lần</div>
-                <div class="panel-title">👁️ Nghỉ mắt</div>
-                <div class="panel-sub">Quy tắc 20-20-20: mỗi <span id="eyeIntervalLabel">20</span> phút, nhìn xa 6m
+<div class="glass-wrap">
+<svg class="glass-svg" viewbox="0 0 100 130">
+<defs>
+<clippath id="glassClip">
+<path d="M22 8 H78 L70 118 Q50 128 30 118 Z"></path>
+</clippath>
+</defs>
+<g clip-path="url(#glassClip)">
+<rect class="glass-fill" height="0" id="waterFillRect" width="100" x="0" y="130"></rect>
+</g>
+<path class="glass-outline" d="M22 8 H78 L70 118 Q50 128 30 118 Z"></path>
+</svg>
+</div>
+<div class="timer" id="waterTimer">30:00</div>
+<div class="timer-label">đến lần nhắc tiếp theo</div>
+<div class="controls">
+<button class="btn-primary" id="waterToggle">Bắt đầu</button>
+<button class="btn-secondary" id="waterReset">Đặt lại</button>
+</div>
+<div class="slider-row">
+<span>Chu kỳ</span>
+<input id="waterSlider" max="90" min="10" step="5" type="range" value="30"/>
+<span class="interval-val"><span id="waterSliderVal">30</span> phút</span>
+</div>
+</div>
+<!-- EYE PANEL -->
+<div class="panel eye">
+<div class="count-badge" id="eyeCount">0 lần</div>
+<div class="panel-title">👁️ Nghỉ mắt</div>
+<div class="panel-sub">Quy tắc 20-20-20: mỗi <span id="eyeIntervalLabel">20</span> phút, nhìn xa 6m
                     trong 20 giây</div>
-
-                <div class="eye-wrap">
-                    <div class="breathe-ring" id="ring1" style="width:70px;height:70px;"></div>
-                    <div class="breathe-ring" id="ring2" style="width:100px;height:100px;"></div>
-                    <div class="breathe-ring" id="ring3" style="width:130px;height:130px;"></div>
-                    <div class="eye-icon">👁️</div>
-                </div>
-
-                <div class="timer" id="eyeTimer">20:00</div>
-                <div class="timer-label">đến lần nhắc tiếp theo</div>
-
-                <div class="controls">
-                    <button class="btn-primary" id="eyeToggle">Bắt đầu</button>
-                    <button class="btn-secondary" id="eyeReset">Đặt lại</button>
-                </div>
-
-                <div class="slider-row">
-                    <span>Chu kỳ</span>
-                    <input type="range" id="eyeSlider" min="10" max="60" step="5" value="20">
-                    <span class="interval-val"><span id="eyeSliderVal">20</span> phút</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="footnote">Mở trình duyệt và giữ tab này để nhận nhắc nhở. Không cần tài khoản, dữ liệu không lưu lại
+<div class="eye-wrap">
+<div class="breathe-ring" id="ring1" style="width:70px;height:70px;"></div>
+<div class="breathe-ring" id="ring2" style="width:100px;height:100px;"></div>
+<div class="breathe-ring" id="ring3" style="width:130px;height:130px;"></div>
+<div class="eye-icon">👁️</div>
+</div>
+<div class="timer" id="eyeTimer">20:00</div>
+<div class="timer-label">đến lần nhắc tiếp theo</div>
+<div class="controls">
+<button class="btn-primary" id="eyeToggle">Bắt đầu</button>
+<button class="btn-secondary" id="eyeReset">Đặt lại</button>
+</div>
+<div class="slider-row">
+<span>Chu kỳ</span>
+<input id="eyeSlider" max="60" min="10" step="5" type="range" value="20"/>
+<span class="interval-val"><span id="eyeSliderVal">20</span> phút</span>
+</div>
+</div>
+</div>
+<div class="footnote">Mở trình duyệt và giữ tab này để nhận nhắc nhở. Không cần tài khoản, dữ liệu không lưu lại
             sau khi đóng trang.</div>
-        <div class="footnote">© 2026 · Designed by <a href="https://github.com/nazhuldev" target="_blank"
-                style="color:var(--water); text-decoration:underline;">Kyu Dev</a></div>
-    </div>
-
-    <!-- OVERLAY -->
-    <div class="overlay" id="overlay">
-        <div class="overlay-icon" id="overlayIcon">💧</div>
-        <h2 id="overlayTitle">Đến giờ uống nước rồi!</h2>
-        <p id="overlayText">Rót một ly nước và uống từ từ nhé. Cơ thể bạn sẽ cảm ơn bạn đó.</p>
-        <div class="timer" id="overlayTimer"></div>
-        <button class="btn-secondary" id="overlayDismiss" style="margin-top:18px;">Đã xong</button>
-    </div>
-
-    <script>
+<div class="footnote">© 2026 · Designed by <a href="https://github.com/nazhuldev" style="color:var(--water); text-decoration:underline;" target="_blank">Kyu Dev</a></div>
+</div>
+<!-- OVERLAY -->
+<div class="overlay" id="overlay">
+<div class="overlay-icon" id="overlayIcon">💧</div>
+<h2 id="overlayTitle">Đến giờ uống nước rồi!</h2>
+<p id="overlayText">Rót một ly nước và uống từ từ nhé. Cơ thể bạn sẽ cảm ơn bạn đó.</p>
+<div class="timer" id="overlayTimer"></div>
+<button class="btn-secondary" id="overlayDismiss" style="margin-top:18px;">Đã xong</button>
+</div>
+<script>
         function beep(freq, dur) {
             try {
                 const ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -585,7 +565,5 @@
             clearInterval(overlayHandle);
         });
     </script>
-
 </body>
-
 </html>
